@@ -1,76 +1,48 @@
-<div align="center">
-
 <img src="./assets/animated-profile-banner.gif" width="100%" alt="the-patch-dev · Linux, cybersecurity and open source">
 
-<img src="./assets/typing.svg" width="560" alt="Cybersecurity · Linux · Independent research">
+I’m a cybersecurity graduate and former educator. In my Linux lab, I investigate two questions. **What triggered this alert? What made the desktop freeze?**
 
-I’m a cybersecurity graduate and former educator. I build detection tools and investigate Linux performance problems in my home lab.
+## `~/mihari`　見張り
 
-<h2>見張り · Mihari</h2>
+[**Mihari**](https://mihari.dev) is the offline security engine I’m building to make alerts easier to investigate. Each finding carries the IDs of the observations that triggered it.
 
-<a href="https://mihari.dev"><b>The Living SIEM</b></a>
+One problem I’m working on is how to count five identical SSH failures in a second without counting them twice when a log is replayed. I’m comparing Rust and Go against the same 164 synthetic cases, with Python as a behavioural reference.
 
-I lead development of an offline security engine that lets an analyst trace a finding back to the events that triggered it. Rust is the primary implementation. I’m comparing it with Go using the same synthetic inputs, with Python as a reference.
+[Engineering notes](https://mihari.dev/engineering/)　 /　 [Try a simulated investigation](https://mihari.dev/simulations/)
 
-<p><b>5 detection rules</b>　·　<b>164 shared cases</b>　·　<b>AMD64 &amp; ARM64</b></p>
+## `~/lab`　調査
 
-<a href="https://mihari.dev/engineering/">Engineering</a>　 · 　<a href="https://mihari.dev/simulations/">Try the simulations</a>
+**The cursor freezes. The audio keeps playing.** I’ve been tracing that half-second gap through the Linux desktop stack.
 
-<h2>道具 · Tools</h2>
+- [21 Seconds Later](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later) — Reproducing intermittent stutter on Bazzite and KDE Plasma Wayland.
+- [KWin Some, Lose Some](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some) — Comparing compositor response times with waits in the NVIDIA driver.
 
-<p><b>Cybersecurity &amp; networking</b></p>
+## `~/tools`　道具
 
+**Network analysis & security**  
 <img src="./assets/Wireshark.svg" height="24" alt="Wireshark">
 <img src="./assets/WireGuard.svg" height="24" alt="WireGuard">
 <img src="./assets/OpenWrt.svg" height="24" alt="OpenWrt">
 
-<p><b>Operating systems</b></p>
-
+**Linux & infrastructure**  
 <img src="./assets/Linux.svg" height="24" alt="Linux">
 <img src="./assets/ArchLinux.svg" height="24" alt="Arch Linux">
 <img src="./assets/Fedora.svg" height="24" alt="Fedora">
 <img src="./assets/Debian.svg" height="24" alt="Debian">
-
-<p><b>Infrastructure &amp; homelab</b></p>
-
+<br>
 <img src="./assets/Cloudflare.svg" height="24" alt="Cloudflare">
 <img src="./assets/Docker.svg" height="24" alt="Docker">
 <img src="./assets/RaspberryPi.svg" height="24" alt="Raspberry Pi">
 
-<p><b>Developer tools &amp; workflow</b></p>
-
+**Development & automation**  
 <img src="./assets/Git.svg" height="24" alt="Git">
 <img src="./assets/GitHubActions.svg" height="24" alt="GitHub Actions">
 <img src="./assets/Bash.svg" height="24" alt="Bash">
 
-<p><b>Languages &amp; scripting</b></p>
+I use Python, Bash and SQL. I’m learning Rust and Go through Mihari.
 
-![Python, Bash and SQLite](./assets/languages.svg)
+## `~/activity`　記録
 
-<p><b>Currently learning</b></p>
+<img src="./assets/activity.svg" width="100%" alt="117 GitHub contributions across 9 active days, 22 November to 19 December 2026">
 
-![Rust and Go](./assets/learn.svg)
-
-<h2>調査 · Linux investigations</h2>
-
-What makes a desktop freeze for half a second while the audio keeps playing?
-
-<a href="https://github.com/the-patch-dev/Bazzite-21-Seconds-Later"><b>Bazzite · 21 Seconds Later</b></a><br>
-Reproducing intermittent stutter on KDE Plasma Wayland.
-
-<a href="https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some"><b>NVIDIA · KWin Some, Lose Some</b></a><br>
-Comparing desktop response times with kernel waits.
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<p align="center">
-  <img width="58%" src="https://github-readme-stats.vercel.app/api?username=the-patch-dev&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;custom_title=Public%20activity" alt="GitHub public activity"><br>
-  <img width="48%" src="./assets/volume.svg" alt="Public code by language including third-party code">
-  <img width="48%" src="https://streak-stats.demolab.com?user=the-patch-dev&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=370" alt="GitHub contribution streak">
-</p>
-
-<img src="./assets/wave.svg" width="100%" alt="">
-
-</div>
-
-Credit to @alessandrorebosio for inspiring profile design
+`#p / 観察 · 理解 · 検証`　 Observe. Understand. Verify.
