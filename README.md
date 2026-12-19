@@ -13,7 +13,7 @@
 
 ## `~/mihari`
 
-<a href="https://mihari.dev/" title="Explore Mihari"><img src="./assets/mihari.png" width="100%" alt="Mihari SIEM"></a>
+<p align="center"><a href="https://mihari.dev/" title="Explore Mihari"><img src="./assets/mihari.png" width="84%" alt="Mihari SIEM"></a></p>
 
 **Five failed logins in one second. One alert.**
 

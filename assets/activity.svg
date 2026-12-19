@@ -1,39 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 180" width="720" height="180" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img">
 <title>GitHub contributions, 22 November to 19 December 2026</title>
 <desc>Daily contributions: 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9, 7, 10, 4, 0, 0, 0, 0, 0, 0, 0, 7, 25, 31, 16, 8</desc>
-<rect width="720" height="180" rx="10" fill="#0c0e19"/>
-<path stroke="#29263f" d="M242 23V157M270 108H690M270 71H690"/>
-<g font-family="monospace" fill="#a4adc7" font-size="15">
-<text x="24" y="35" fill="#49e8f3">#p / GITHUB</text>
-<text x="22" y="96" font-size="56" fill="#f4f4ff">117</text>
-<text x="25" y="122">contributions</text><text x="25" y="151" fill="#c09cff">9 active days</text>
-<text x="270" y="35">DAILY ACTIVITY</text><text x="690" y="35" text-anchor="end" fill="#c09cff">PEAK 31</text>
-<rect x="270" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="285" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="300" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="315" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="330" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="345" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="360" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="375" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="390" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="405" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="420" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="435" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="450" y="109.6" width="10" height="23.400000000000002" rx="2" fill="#37dbe5"/>
-<rect x="465" y="114.8" width="10" height="18.2" rx="2" fill="#37dbe5"/>
-<rect x="480" y="107" width="10" height="26" rx="2" fill="#37dbe5"/>
-<rect x="495" y="122.6" width="10" height="10.4" rx="2" fill="#37dbe5"/>
-<rect x="510" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="525" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="540" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="555" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="570" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="585" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="600" y="130" width="10" height="3" rx="2" fill="#393854"/>
-<rect x="615" y="114.8" width="10" height="18.2" rx="2" fill="#37dbe5"/>
-<rect x="630" y="68" width="10" height="65" rx="2" fill="#37dbe5"/>
-<rect x="645" y="52.39999999999999" width="10" height="80.60000000000001" rx="2" fill="#bc82ff"/>
-<rect x="660" y="91.4" width="10" height="41.6" rx="2" fill="#37dbe5"/>
-<rect x="675" y="112.2" width="10" height="20.8" rx="2" fill="#37dbe5"/>
-<text x="270" y="159">22 NOV</text><text x="690" y="159" text-anchor="end">19 DEC 2026</text></g></svg>
+<defs>
+<linearGradient id="bg"><stop stop-color="#101d29"/><stop offset="1" stop-color="#141326"/></linearGradient>
+<linearGradient id="beam"><stop stop-color="#52ede5" stop-opacity="0"/><stop offset="1" stop-color="#52ede5" stop-opacity=".21"/></linearGradient>
+<clipPath id="plot"><rect x="252" y="61" width="480" height="109"/></clipPath>
+<style>@media (prefers-reduced-motion:reduce){.motion{display:none}}</style>
+</defs>
+<rect x="1" y="1" width="758" height="228" rx="14" fill="url(#bg)" stroke="#324153"/>
+<path d="M222 23V207M252 66H732M252 99H732M252 132H732M252 165H732" stroke="#2a3247"/>
+<g font-family="monospace" fill="#b3c3d8" font-size="17">
+<text x="25" y="39" fill="#60e8e1">28-DAY LOG</text>
+<text x="22" y="110" font-size="68" font-weight="bold" fill="#f3f6ff">117</text>
+<text x="26" y="140" font-size="21">contributions</text>
+<text x="26" y="196" fill="#c8a2ff" font-size="19">9 active days</text>
+<text x="252" y="39">DAILY ACTIVITY</text>
+<text x="729" y="39" text-anchor="end" fill="#caabff">PEAK 31</text>
+<rect x="254" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="271" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="288" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="305" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="322" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="339" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="356" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="373" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="390" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="407" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="424" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="441" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="458" y="138" width="11" height="27" rx="2" fill="#43dace"/>
+<rect x="475" y="144" width="11" height="21" rx="2" fill="#43dace"/>
+<rect x="492" y="135" width="11" height="30" rx="2" fill="#43dace"/>
+<rect x="509" y="153" width="11" height="12" rx="2" fill="#43dace"/>
+<rect x="526" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="543" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="560" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="577" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="594" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="611" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="628" y="161" width="11" height="4" rx="2" fill="#39445e"/>
+<rect x="645" y="144" width="11" height="21" rx="2" fill="#43dace"/>
+<rect x="662" y="90" width="11" height="75" rx="2" fill="#43dace"/>
+<rect x="679" y="72" width="11" height="93" rx="2" fill="#be95ff"/>
+<rect x="696" y="117" width="11" height="48" rx="2" fill="#43dace"/>
+<rect x="713" y="141" width="11" height="24" rx="2" fill="#43dace"/>
+<g class="motion" clip-path="url(#plot)"><g transform="translate(250 0)"><animateTransform attributeName="transform" type="translate" values="246 0;805 0;805 0" keyTimes="0;0.83;1" dur="8s" repeatCount="indefinite"/><rect x="-66" y="61" width="66" height="107" fill="url(#beam)"/><path d="M0 61V168" stroke="#80fff6" opacity=".65"/></g></g>
+<circle cx="718.5" cy="141" r="4" fill="#d6fffb"/>
+<circle class="motion" cx="718.5" cy="141" r="5" stroke="#64f5ed" fill="none"><animate attributeName="r" values="5;13" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2.5s" repeatCount="indefinite"/></circle>
+<text x="252" y="201">22 NOV – 19 DEC 2026</text><text x="730" y="201" text-anchor="end" fill="#63ebea">View history ↗</text></g></svg>
