@@ -127,4 +127,4 @@ Tracing a half-second delay through KWin and the NVIDIA driver.
 
 ## `~/activity`
 
-<a href="https://github.com/the-patch-dev?tab=overview#js-contribution-activity" title="View contribution history"><img src="./assets/activity.svg" width="100%" alt="117 contributions across 9 active days, 22 November to 19 December 2026"></a>
+<a href="https://github.com/the-patch-dev?tab=overview#js-contribution-activity" title="View contribution history"><img src="./assets/activity.gif" width="100%" alt="117 contributions across 9 active days, 22 November to 19 December 2026"></a>
