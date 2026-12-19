@@ -1,47 +1,47 @@
 <div align="center">
 
-<img src="./assets/animated-profile-banner.gif" alt="#p / THE-PATCH-DEV — Linux, cybersecurity, open source" width="100%">
+<img src="./assets/animated-profile-banner.gif" width="100%" alt="the-patch-dev · Linux, cybersecurity and open source">
 
-[**Mihari**](https://mihari.dev) · [**Bazzite research**](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later) · [**NVIDIA research**](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some)
+<p><code>Cybersecurity · Linux · Independent research</code></p>
 
-</div>
+I’m a cybersecurity graduate and former educator. I build detection tools and investigate Linux performance problems in my home lab.
 
-## `$ whoami`
+<h2>見張り · Mihari</h2>
 
-Cybersecurity graduate, independent researcher, project lead, and former educator based in Melbourne, Australia.
+<a href="https://mihari.dev"><b>The Living SIEM</b></a>
 
-I work at the intersection of defensive security, Linux systems, and software engineering. My focus is on building systems that are understandable, testable, and accountable — and documenting what I learn along the way.
+I lead development of an offline security engine that lets an analyst trace a finding back to the events that triggered it. Rust is the primary implementation. I’m comparing it with Go using the same synthetic inputs, with Python as a reference.
 
-## `$ ls ~/projects`
+<p><b>5 detection rules</b>　·　<b>164 shared cases</b>　·　<b>AMD64 &amp; ARM64</b></p>
 
-| Project | Research focus |
-| :--- | :--- |
-| [**Mihari — 見張り**](https://mihari.dev) | Experimental, Linux-native, offline-first SIEM. Rust-first Core, independent Go evaluation, and a preserved Python behavioural reference. |
-| [**Bazzite — 21 Seconds Later**](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later) | System-level reproduction of intermittent KDE Plasma Wayland stutter. |
-| [**NVIDIA — KWin Some, Lose Some**](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some) | Investigating KWin latency and NVIDIA kernel-driver behaviour. |
+<a href="https://mihari.dev/engineering/">Engineering</a>　 · 　<a href="https://mihari.dev/simulations/">Try the simulations</a>
 
-*These are ongoing research and development projects, not production-ready software or verified driver fixes.*
+<h2>道具 · Tools</h2>
 
-## `$ cat ~/lab/stack`
+<p><b>Systems &amp; infrastructure</b></p>
 
-| | |
-| :--- | :--- |
-| **🐧 Systems** | Linux · Fedora · Arch · Bazzite · KDE Plasma |
-| **🛡 Security** | Detection engineering · SIEM · Network analysis · System hardening |
-| **⌨ Development** | Python · Bash · SQL · Git · Learning Rust and Go |
-| **⚙ Infrastructure** | Home lab · Virtualisation · CI/CD · Cloudflare |
+![Linux, Arch Linux, Raspberry Pi and Cloudflare](./assets/net.svg)
 
-## `$ cat ~/research/ethos`
+<p><b>Development &amp; automation</b></p>
 
-- Reproduce before diagnosing.
-- Measure before optimising.
-- Verify before claiming.
-- Document the reasoning and the results.
+![Python, Bash, SQLite, Git and GitHub Actions](./assets/dev.svg)
 
----
+<p><b>Currently learning</b></p>
 
-<div align="center">
+![Rust and Go](./assets/learn.svg)
 
-**Curiosity is the starting point. Evidence is the standard.**
+<h2>調査 · Linux investigations</h2>
+
+What makes a desktop freeze for half a second while the audio keeps playing?
+
+<a href="https://github.com/the-patch-dev/Bazzite-21-Seconds-Later"><b>Bazzite · 21 Seconds Later</b></a><br>
+Reproducing intermittent stutter on KDE Plasma Wayland.
+
+<a href="https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some"><b>NVIDIA · KWin Some, Lose Some</b></a><br>
+Comparing desktop response times with kernel waits.
+
+<hr>
+<code>観察　·　理解　·　検証</code><br>
+<sub>Observe. Understand. Verify.</sub>
 
 </div>
