@@ -36,9 +36,30 @@ While setting up Secure Boot on Fedora Silverblue, I found that my NVIDIA module
 
 ```text
 $ nvcheck
-Secure Boot    enabled
-MOK            enrolled
-Modules        5/5 passed
+==== NVIDIA UPDATE PREFLIGHT ====
+SecureBoot enabled
+/etc/pki/akmods/certs/public_key.der is already enrolled
+
+Target deployment: 45.20261219.0
+Currently booted: False
+Target kernel: 7.3.9-300.fc45.x86_64
+NVIDIA version: 620.85.02
+
+[PASS] nvidia
+[PASS] nvidia-drm
+[PASS] nvidia-modeset
+[PASS] nvidia-uvm
+[PASS] nvidia-peermem
+
+==== PREFLIGHT PASSED ====
+Metadata checks passed. Kernel acceptance remains untested.
+```
+
+If a check fails, the script stops and reports the reason. For example, a driver version mismatch produces this final message.
+
+```text
+==== PREFLIGHT FAILED ====
+nvidia-drm: driver version mismatch
 ```
 
 </details>
