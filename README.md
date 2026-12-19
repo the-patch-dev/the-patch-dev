@@ -5,9 +5,9 @@
 <details>
 <summary>Read the terminal text</summary>
 
-**Profile** — Linux, networking, packet analysis, Bash, Python and SQL. I’m interested in privacy, open source and how applications interact with hardware.
+**Profile** — Linux and networking, cybersecurity, Python, Bash, SQL, and packet analysis.
 
-**Active projects** — Building Mihari, comparing Rust and Go, and investigating KDE Wayland stutter through NVIDIA driver traces and Linux bug reports.
+**Projects** — Mihari for security monitoring and NVIDIA Preflight for Fedora Silverblue diagnostics.
 
 </details>
 
@@ -21,15 +21,35 @@ I’m building a SIEM that reads logs offline. My favourite test? Replay the sam
 
 [Engineering notes ↗](https://mihari.dev/engineering/)　 [Try a simulation ↗](https://mihari.dev/simulations/)
 
-## `~/investigations`
+## `~/silverblue-nvidia-preflight`
 
-**The cursor freezes. The audio keeps playing.**
+**Five NVIDIA modules. One check before I reboot.**
 
-[21 Seconds Later](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later)  
-Reproducing desktop stutter on Bazzite and KDE Plasma.
+While setting up Secure Boot on Fedora Silverblue, I found that my NVIDIA module had no signer listed. I wrote a read-only Python tool to catch that before the next reboot.
 
-[KWin Some, Lose Some](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some)  
-Tracing a half-second delay through KWin and the NVIDIA driver.
+`nvcheck` checks Secure Boot and key enrolment, then compares the kernel release, driver version, and signing metadata for all five modules in the default deployment.
+
+[View the script and tests ↗](https://github.com/the-patch-dev/silverblue-nvidia-preflight)
+
+<details>
+<summary>Sample nvcheck result</summary>
+
+```text
+$ nvcheck
+Secure Boot    enabled
+MOK            enrolled
+Modules        5/5 passed
+```
+
+</details>
+
+## `~/upstream`
+
+**The cursor froze. The audio kept playing.**
+
+[Bazzite #6629](https://github.com/ublue-os/bazzite/issues/6629) · I reported intermittent desktop hitches on Plasma Wayland and shared a Python probe that captures kernel stacks when KWin is slow to respond.
+
+[NVIDIA #1361](https://github.com/NVIDIA/open-gpu-kernel-modules/issues/1361#issuecomment-7864110471) · I shared my RTX 3060 observations in an existing driver discussion. I couldn’t establish whether the desktop hitches and the suspend issue shared a cause.
 
 ## `~/toolbox`
 
