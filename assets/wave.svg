@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 70">
+<defs><linearGradient id="g"><stop stop-color="#00d3e9"/><stop offset="1" stop-color="#973cf2"/></linearGradient></defs>
+<path fill="url(#g)" opacity=".4" d="M0 22 Q225 70 450 30 T900 32 V70 H0Z"/>
+<path fill="url(#g)" opacity=".75" d="M0 38 Q225 0 450 38 T900 38 V70 H0Z"><animate attributeName="d" values="M0 38 Q225 0 450 38 T900 38 V70 H0Z;M0 38 Q225 68 450 38 T900 38 V70 H0Z;M0 38 Q225 0 450 38 T900 38 V70 H0Z" dur="9s" repeatCount="indefinite"/></path></svg>
