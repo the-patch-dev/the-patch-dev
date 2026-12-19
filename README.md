@@ -61,20 +61,13 @@ Reproducing intermittent stutter on KDE Plasma Wayland.
 <a href="https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some"><b>NVIDIA · KWin Some, Lose Some</b></a><br>
 Comparing desktop response times with kernel waits.
 
-<h2>活動 · GitHub analytics</h2>
+<h2 align="center">📊 GitHub Analytics</h2>
 
-<img src="https://github-readme-stats.vercel.app/api?username=the-patch-dev&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;custom_title=Public%20activity" width="467" alt="GitHub public activity">
-
-<img src="./assets/volume.svg" width="495" alt="Public repository language breakdown by bytes">
-<br>
-<sub>Includes third-party source trees. Code volume does not indicate proficiency.</sub>
-
-<img src="https://streak-stats.demolab.com?user=the-patch-dev&amp;theme=tokyonight&amp;hide_border=true" width="495" alt="GitHub contribution streak">
-
-<hr>
-<code>観察　·　理解　·　検証</code><br>
-<sub>Observe. Understand. Verify.</sub>
-
+<p align="center">
+  <img width="58%" src="https://github-readme-stats.vercel.app/api?username=the-patch-dev&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;custom_title=Public%20activity" alt="GitHub public activity"><br>
+  <img width="48%" src="./assets/volume.svg" alt="Public code by language including third-party code">
+  <img width="48%" src="https://streak-stats.demolab.com?user=the-patch-dev&amp;theme=tokyonight&amp;hide_border=true&amp;card_width=370" alt="GitHub contribution streak">
+</p>
 
 <img src="./assets/wave.svg" width="100%" alt="">
 
