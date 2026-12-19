@@ -1,8 +1,6 @@
 <div align="center">
 
-# #p / THE-PATCH-DEV
-
-**Linux · Cybersecurity · Open Source**
+<img src="./assets/animated-profile-banner.gif" alt="#p / THE-PATCH-DEV — Linux, cybersecurity, open source" width="100%">
 
 [**Mihari**](https://mihari.dev) · [**Bazzite research**](https://github.com/the-patch-dev/Bazzite-21-Seconds-Later) · [**NVIDIA research**](https://github.com/the-patch-dev/NVIDIA-KWin-Some-Lose-Some)
 
