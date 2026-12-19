@@ -72,3 +72,5 @@ Comparing desktop response times with kernel waits.
 <img src="./assets/wave.svg" width="100%" alt="">
 
 </div>
+
+Credit to @alessandrorebosio for inspiring profile design
